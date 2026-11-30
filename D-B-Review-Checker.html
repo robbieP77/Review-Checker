@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Review Checker3.6.5</title>
+  <title>Review Checker 3.6.5</title>
 
   <style>
     :root {
@@ -2430,7 +2430,7 @@ if(selRx){
     window.ntbcHoles = [];
     window.summaryChecksArmed = false;
     let conflictNodes = new Set();
-    let bounds = null, view = null, showLinks = true, showHoleLabels = true;
+    let bounds = null, view = null, showLinks = true, showHoleLabels = false;
 
     let dragging = false, dragStart = null, viewStart = null;
     let animRunning = false, animT = 0, animMin = 0, animMax = 0, lastRAF = 0;
@@ -5183,7 +5183,7 @@ const timedOnly = pts.filter(p=>Number.isFinite(currentTimeConflict(p)));
             elExplosivesColumnLength.textContent = 'Requires review, check if double priming is required for deep holes)';
           } else {
             elExplosivesColumnLength.className = 'summary-status confirm';
-            elExplosivesColumnLength.textContent = 'Passed, Please review if reactive ground?';
+            elExplosivesColumnLength.textContent = 'Passed, Please review if reactive ground "use ONLY APEX 2370"?';
           }
         }
       }catch(e){/* silent */}
@@ -10226,7 +10226,7 @@ if(vibApproxToggle && vibApproxDetails){
           <button id="btnFit">Fit to data</button>
           <button id="btnToggleConflicts">Toggle conflict links</button>
           <label class="small" style="display:flex;align-items:center;gap:6px;margin:0;">
-            <input id="chkShowHoleLabels" class="chkShowHoleLabels" type="checkbox" checked />
+            <input id="chkShowHoleLabels" class="chkShowHoleLabels" type="checkbox" />
             Show hole IDs
           </label>
         </div>
@@ -10248,7 +10248,7 @@ if(vibApproxToggle && vibApproxDetails){
         <div class="actions right">
           <button id="btnRecalcMapCall" class="small">Run review</button>
           <label class="small" style="display:flex;align-items:center;gap:6px;margin:0;">
-            <input class="chkShowHoleLabels" type="checkbox" checked />
+            <input class="chkShowHoleLabels" type="checkbox" />
             Show hole IDs
           </label>
         </div>
@@ -10281,7 +10281,7 @@ if(vibApproxToggle && vibApproxDetails){
             <input id="firingSequenceMultiplier" type="number" step="0.1" value="1" style="width:80px" />
           </label>
           <label class="small" style="display:flex;align-items:center;gap:6px;margin:0;">
-            <input class="chkShowHoleLabels" type="checkbox" checked />
+            <input class="chkShowHoleLabels" type="checkbox" />
             Show hole IDs
           </label>
         </div>
@@ -10318,7 +10318,7 @@ if(vibApproxToggle && vibApproxDetails){
         <div class="right actions">
           <button id="btnFitExplosive">Fit to data</button>
           <label class="small" style="display:flex;align-items:center;gap:6px;margin:0;">
-            <input class="chkShowHoleLabels" type="checkbox" checked />
+            <input class="chkShowHoleLabels" type="checkbox" />
             Show hole IDs
           </label>
         </div>
@@ -10362,7 +10362,7 @@ if(vibApproxToggle && vibApproxDetails){
         <div class="right actions">
           <button id="btnFitSdob">Fit to data</button>
           <label class="small" style="display:flex;align-items:center;gap:6px;margin:0;">
-            <input class="chkShowHoleLabels" type="checkbox" checked />
+            <input class="chkShowHoleLabels" type="checkbox" />
             Show hole IDs
           </label>
         </div>
@@ -10400,7 +10400,7 @@ if(vibApproxToggle && vibApproxDetails){
         <div class="right actions">
           <button id="btnFitColumnLength" class="small">Fit to data</button>
           <label class="small" style="display:flex;align-items:center;gap:6px;margin:0;">
-            <input class="chkShowHoleLabels" type="checkbox" checked />
+            <input class="chkShowHoleLabels" type="checkbox" />
             Show hole IDs
           </label>
         </div>
@@ -10458,7 +10458,7 @@ if(vibApproxToggle && vibApproxDetails){
       <div class="right actions">
         <button id="btnFitMyMap" class="small">Fit</button>
         <label class="small" style="display:flex;align-items:center;gap:6px;margin:0;">
-          <input class="chkShowHoleLabels" type="checkbox" checked />
+          <input class="chkShowHoleLabels" type="checkbox" />
           Show hole IDs
         </label>
       </div>
@@ -10504,7 +10504,7 @@ if(vibApproxToggle && vibApproxDetails){
           Include NTBC/HRDC
         </label>
         <label class="small" style="display:flex;align-items:center;gap:6px;margin:0;">
-          <input class="chkShowHoleLabels" type="checkbox" checked />
+          <input class="chkShowHoleLabels" type="checkbox" />
           Show hole IDs
         </label>
       </div>
